@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bee & Blossom Chat - Gemini AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="bee-icon">🐝</span>
+                    <h1>Bee & Blossom Chat</h1>
+                    <span class="flower-icon">🌸</span>
+                </div>
+                <div class="theme-toggle-container">
+                    <span class="theme-label">🌸</span>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <div class="toggle-slider"></div>
+                    </button>
+                    <span class="theme-label">🐝</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Chat Container -->
+        <main class="chat-container">
+            <div class="chat-header">
+                <h2>Chat with Gemini AI</h2>
+                <button class="clear-chat-btn" id="clearChatBtn">
+                    <span>🗑️</span>
+                    Clear Chat
+                </button>
+            </div>
+
+            <!-- Messages Area -->
+            <div class="messages-area" id="messagesArea">
+                <div class="welcome-message">
+                    <div class="welcome-icon">🌸🐝🌸</div>
+                    <p>Welcome to Bee & Blossom Chat! Ask me anything and I'll help you out. 🌻</p>
+                </div>
+            </div>
+
+            <!-- Loading Spinner -->
+            <div class="loading-container" id="loadingContainer">
+                <div class="buzzing-bee">🐝</div>
+                <p>Thinking...</p>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="input-container">
+                    <textarea 
+                        id="messageInput" 
+                        placeholder="Type your message here... 🌸"
+                        rows="1"
+                        maxlength="2000"
+                    ></textarea>
+                    <button class="send-btn" id="sendBtn">
+                        <span>Send 🐝</span>
+                    </button>
+                </div>
+                <div class="input-footer">
+                    <span class="character-counter" id="characterCounter">0 / 2000</span>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Powered by Google Gemini AI 🌻 Made with 💖</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
